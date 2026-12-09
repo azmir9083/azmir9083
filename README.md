@@ -6,7 +6,7 @@ I work at the intersection of **cybersecurity, cloud, and data**, mostly with Py
 - 📄 **IEEE-published (CMSS 2026):** co-authored a paper comparing deep learning and classical ML for cancer-type classification from gene expression data. [DOI: 10.1109/CMSS69636.2026.11688231](https://doi.org/10.1109/CMSS69636.2026.11688231) · [Code & summary](https://github.com/azmir9083/cancer-type-classification-rnaseq)
 - 🛡️ **Google Cybersecurity Certificate**
 - 💼 **Internships:** Data Engineering Intern at America Visa Advisory (Python, SQL, Excel) · Junior Front-End Developer Intern at Comfort Digital (WordPress, HTML/CSS/JS)
-- 🔭 **Now researching:** whether blockchain decentralization actually improves security
+- 🔐 **Research:** measured where blockchain security fails across 1,395 incidents ($27.68B) · [Paper & code](https://github.com/azmir9083/blockchain-decentralization-security)
 - 🎓 SFBU President's Scholarship recipient (full tuition)
 - 💼 Open to **internships** in cybersecurity, cloud, software engineering,AI/ML and data Engineering
 - 📍 Fremont, California
@@ -17,6 +17,7 @@ I work at the intersection of **cybersecurity, cloud, and data**, mostly with Py
 
 | Project | What it does | Tech |
 |---|---|---|
+| [Blockchain Security Measurement Study](https://github.com/azmir9083/blockchain-decentralization-security) | Analyzes 1,395 crypto hacks ($27.68B) and Bitcoin/Ethereum consensus concentration to test whether decentralization improves security; includes the full paper | Python, SciPy, Matplotlib |
 | [Cancer Type Classification (IEEE CMSS 2026)](https://github.com/azmir9083/cancer-type-classification-rnaseq) | Published paper: deep learning (MLP, 1D-CNN, autoencoder) vs classical ML for identifying 5 cancer types from TCGA RNA-Seq gene expression | Python, PyTorch, scikit-learn |
 | [Stock Trend Classification](https://github.com/azmir9083/machine-learning-projects/tree/main/stock-trend-classification) | Classifies Apple (AAPL) daily moves as bullish or bearish from 18 technical indicators, comparing a Decision Tree with an LSTM | Python, scikit-learn, TensorFlow |
 | [Property Management Database](https://github.com/azmir9083/property-management-system-sql) | 8-table relational database with joins and nested queries for a property-management company | SQL (MySQL) |
